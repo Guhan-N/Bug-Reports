@@ -21,6 +21,7 @@ All vulnerabilities documented here were:
 | VR-001 | E-commerce Platform | SQL Injection | **Critical (9.1)** | Reported | Dec 24, 2026 |
 | VR-002 | Meesho Affiliate Platform | IDOR | **High (7.5)** | Reported | Dec 24, 2026 |
 | VR-003 | Corporate SaaS Platform | IDOR | **Medium (6.5)** | Submitted via HackerOne | Dec 24, 2026 |
+| VR-004 | ELFBAR India | WordPress User Enumeration | **Medium (5.3)** | Discovered | Dec 28, 2026 |
 
 ---
 
@@ -56,6 +57,16 @@ All vulnerabilities documented here were:
 
 ---
 
+### [VR-004] Medium Severity WordPress User Enumeration - ELFBAR India
+**File:** [elfbar_wp_user_enum.md](./elfbar_wp_user_enum.md)
+
+- **Severity:** Medium (CVSS 5.3)
+- **Type:** Information Disclosure / User Enumeration
+- **Impact:** Exposes admin username, enables targeted brute-force attacks
+- **Status:** Discovered, pending disclosure
+
+---
+
 ## 🛠️ Technical Skills Demonstrated
 
 - **Vulnerability Types:** SQL Injection, IDOR, Broken Access Control, Authentication Bypass
@@ -67,10 +78,10 @@ All vulnerabilities documented here were:
 
 ## 📊 Statistics
 
-- **Total Vulnerabilities Found:** 3
+- **Total Vulnerabilities Found:** 4
 - **Critical:** 1
 - **High:** 1
-- **Medium:** 1
+- **Medium:** 2
 - **Response Rate:** Pending (reports submitted same day)
 
 ---
